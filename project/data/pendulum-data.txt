@@ -1,0 +1,14 @@
+# Used pendulum number 3 from the stairs
+
+length_measuring_tape_bottom = np.array([0.36, 0.356, 0.357, 0.355]) # m
+length_measuring_tape_top = np.array([22.2315, 22.155, 22.160, 22.158])
+
+length_laser_to_top = np.array([22.156, 22.154, 22.153, 22.150]) # m. To the cardboard
+length_laser_to_bottom = np.array([0.362, 0.358, 0.359, 0.361]) # m. To the bottom of the pendulum
+
+
+sig_length_measuring_tape_bottom = np.array([0.02, 0.05, 0.01, 0.01]) # m
+sig_length_measuring_tape_top = np.array([0.13, 0.09, 0.10, 0.11]) # m. Height of pendulum: 36  mm
+
+sig_length_laser_to_bottom = 0.001 # m
+sig_length_laser_to_top = 0.02 # m

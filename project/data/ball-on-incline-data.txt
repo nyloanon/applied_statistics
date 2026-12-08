@@ -1,0 +1,23 @@
+Length measurements, angle measurments for both table orientations
+
+Note: for the angle measurements, we checked that the goniometer's thread is centred.
+
+To cross-check the $g$-value we record a time series for a different ball. The measurements for the larger ball are called "2", whereas the measurements with the smaller ball are called "1".
+
+
+ball_diameter_1 = np.array([11.9, 12.1, 12.2, 12.0]) # mm. Error = 0.1 mm (caliper)
+ball_diameter_2 = np.array([16.0, 15.7, 15.9, 15.8]) # mm. Error = 0.1 mm (caliper)
+rail_width = np.array([6.1, 5.5, 6.0, 5.5]) # mm. Error = 0.1 mm (caliper)
+gate_positions = np.array([[23.8, 37.0, 50.1, 63.1, 75.9], [23.8, 36.9, 49.9, 62.9, 75.8], [23.8, 36.9, 50.0, 62.8, 75.9], [23.8, 36.8, 49.9, 62.9, 75.7]]) # In cm. Error: 0.1 cm
+
+angle_hanging_1 = np.array([14.10, 14.05, 14.31, 14.07]) # degrees
+angle_hanging_2 = np.array([13.95, 14.15, 14.10, 13.96]) # degrees
+
+sig_angle_hanging_1 = np.array([0.3, 0.1, 0.2, 0.2]) # degrees
+sig_angle_hanging_2 = np.array([0.2, 0.1, 0.2, 0.1]) # degrees
+
+length = np.array([88.70, 88.68, 88.71, 88.65]) # cm. Error = 0.1 cm (tape)
+height = np.array([22.25, 22.15, 22.26, 22.21]) # cm.  Error = 0.1 cm (tape)
+
+sig_tape = 0.1 # cm
+sig_caliper = 0.1 # mm
